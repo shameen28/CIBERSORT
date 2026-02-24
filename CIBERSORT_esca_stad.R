@@ -446,19 +446,6 @@ cat("\n-------------------------------------------------------------------------
 plot_matrix <- r_matrix
 
 
-# Now plot this filtered matrix
-# corrplot(plot_matrix,
-#          method = "number", # Show actual correlation values
-#          type = "upper",    # Show only the upper triangle
-#          tl.col = "black",  # Color of text labels
-#          tl.srt = 45,       # Rotate text labels for readability
-#          diag = FALSE,      # Don't show diagonal (self-correlation)
-#          na.label = " ",    # Don't show "NA" for non-significant correlations, just leave blank
-#          # title = paste0("Significant Immune Cell Correlations in MSI-H (",
-#          #                "|r| >= 0.4", correlation_threshold, ", q <= 0.05", q_value_threshold, ")"),
-#          mar = c(0,0,1,0),  # Adjust margins
-#          col = colorRampPalette(c("blue", "white", "red"))(200) # Custom color scale
-# )
 ## Correlation plot with numbers ----------
 corrplot(plot_matrix,
          method = "number",    # Show correlation values
